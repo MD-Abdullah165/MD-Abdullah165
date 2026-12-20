@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275" role="img" aria-labelledby="title desc">
+  <title id="title">Md. Abdullah</title>
+  <desc id="desc">AI, computer vision, robotics, machine learning and software engineering.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop offset="0%" stop-color="#101e33"/>
+      <stop offset="100%" stop-color="#0a3340"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#60d8bd"/>
+      <stop offset="100%" stop-color="#6ab3ff"/>
+    </linearGradient>
+    <pattern id="grid" width="27" height="27" patternUnits="userSpaceOnUse">
+      <path d="M27 0H0V27" fill="none" stroke="#96c7d5" stroke-opacity=".12" stroke-width=".7"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="998" height="273" rx="20" fill="url(#background)" stroke="#32606e" stroke-width="2"/>
+  <rect x="620" y="2" width="378" height="271" rx="19" fill="url(#grid)"/>
+  <rect x="40" y="33" width="45" height="4" rx="2" fill="url(#accent)"/>
+
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text x="40" y="71" fill="#94ddcd" font-size="16" font-weight="700" letter-spacing="3">INTELLIGENT SYSTEMS &amp; SOFTWARE</text>
+    <text x="38" y="132" fill="#f1f7fb" font-size="54" font-weight="700" letter-spacing="-1.5">Md. Abdullah</text>
+    <text x="41" y="161" fill="#a6bdce" font-size="18" font-weight="500">@MD-Abdullah165</text>
+    <text x="41" y="206" fill="#e4f6ff" font-size="21" font-weight="600">AI  ·  COMPUTER VISION  ·  ROBOTICS</text>
+    <text x="41" y="237" fill="#a3c6d2" font-size="19">Machine Learning &amp; Software Engineering</text>
+  </g>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="814" cy="137" r="86" stroke="#76c6db" stroke-opacity=".22" stroke-width="1"/>
+    <circle cx="814" cy="137" r="65" stroke="#8db9ff" stroke-opacity=".38" stroke-width="1.5" stroke-dasharray="4 5"/>
+    <circle cx="814" cy="137" r="48" stroke="#60d8bd" stroke-width="2"/>
+    <circle cx="814" cy="137" r="31" stroke="#60d8bd" stroke-opacity=".55" stroke-width="1.5"/>
+    <path d="M814 103v21m0 26v21M780 137h21m26 0h21" stroke="#d4f7ed" stroke-width="1.7"/>
+    <circle cx="814" cy="137" r="4" fill="#d4f7ed" stroke="none"/>
+    <path d="M760 62h-40v35 M868 62h40v35 M760 212h-40v-35 M868 212h40v-35" stroke="#63d1bd" stroke-width="2.4"/>
+    <path d="M718 106h-24v-24h-35 M910 168h25v27h28 M754 214l-19 25h-58 M875 59l18-22h61" stroke="#5cb9d6" stroke-opacity=".6" stroke-width="1.2"/>
+    <g fill="#79dfc8" stroke="none">
+      <circle cx="659" cy="82" r="3.6"/>
+      <circle cx="963" cy="195" r="3.6"/>
+      <circle cx="677" cy="239" r="3.6"/>
+      <circle cx="954" cy="37" r="3.6"/>
+    </g>
+  </g>
+</svg>
