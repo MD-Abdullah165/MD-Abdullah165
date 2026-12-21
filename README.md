@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Md. Abdullah</h1>
   <p><strong>AI &amp; Computer Vision · Robotics · Machine Learning · Software Engineering</strong></p>
-  <img src="assets/armored-engineer.png" alt="A futuristic crimson-and-bronze armored engineer sitting in an office chair and coding on a laptop in a robotics laboratory" width="760">
+  <img src="assets/armored-engineer.gif" alt="An animated futuristic armored engineer typing on a laptop with glowing circuits and electronics" width="760">
   <br>
   <img src="assets/focus-strip.gif" alt="Animated focus areas: artificial intelligence, computer vision, machine learning, robotics, automation and software engineering" width="760">
   <p><a href="https://orcid.org/0009-0006-9806-3107">ORCID Research Profile</a> · <a href="https://github.com/MD-Abdullah165?tab=repositories">Explore my repositories</a></p>
