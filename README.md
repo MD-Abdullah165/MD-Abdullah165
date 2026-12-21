@@ -1,6 +1,15 @@
-![Md. Abdullah — AI, Computer Vision, Robotics, Machine Learning and Software Engineering](assets/banner.svg)
+<div align="center">
+  <h1>Md. Abdullah</h1>
+  <p><strong>AI &amp; Computer Vision · Robotics · Machine Learning · Software Engineering</strong></p>
+  <img src="assets/armored-engineer.png" alt="A futuristic crimson-and-bronze armored engineer sitting in an office chair and coding on a laptop in a robotics laboratory" width="760">
+  <br>
+  <img src="assets/focus-strip.gif" alt="Animated focus areas: artificial intelligence, computer vision, machine learning, robotics, automation and software engineering" width="760">
+  <p><a href="https://orcid.org/0009-0006-9806-3107">ORCID Research Profile</a> · <a href="https://github.com/MD-Abdullah165?tab=repositories">Explore my repositories</a></p>
+</div>
 
-## About me
+---
+
+## Research & engineering
 
 I'm **Md. Abdullah**, interested in building intelligent systems and practical software. My focus spans artificial intelligence, computer vision, machine learning, robotics, and full-stack development.
 
@@ -9,7 +18,7 @@ I'm **Md. Abdullah**, interested in building intelligent systems and practical s
 - **Software Engineering** — backend APIs, database-driven web applications, and responsive interfaces.
 - **Research** — [ORCID profile](https://orcid.org/0009-0006-9806-3107)
 
-## Tech stack
+## Technology stack
 
 | Area | Technologies |
 | :--- | :--- |
@@ -20,7 +29,7 @@ I'm **Md. Abdullah**, interested in building intelligent systems and practical s
 | **Databases** | <img src="https://skillicons.dev/icons?i=mysql,postgres,sqlite&amp;theme=dark" alt="MySQL, PostgreSQL and SQLite" height="43"><br>MySQL · PostgreSQL · SQLite · TypeORM · Eloquent |
 | **Development tools** | <img src="https://skillicons.dev/icons?i=git,github&amp;theme=dark" alt="Git and GitHub" height="43"><br>Git · GitHub · Jupyter Notebook · Composer · npm |
 
-## Featured projects
+## Selected projects
 
 <table>
   <tr>
@@ -55,6 +64,6 @@ I'm **Md. Abdullah**, interested in building intelligent systems and practical s
 | [Todo List](https://github.com/MD-Abdullah165/Todo-List) | A simple web application for organizing tasks. | PHP · JavaScript · HTML · CSS |
 | [WEBTECH-SUMMER](https://github.com/MD-Abdullah165/WEBTECH-SUMMER) | Web technology coursework covering personal profiles, customer and patient registration forms. | HTML · CSS · PHP |
 
-## Connect
+## Connect with me
 
 [GitHub](https://github.com/MD-Abdullah165) · [ORCID](https://orcid.org/0009-0006-9806-3107)
